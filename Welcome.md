@@ -1,6 +1,6 @@
 Alpha Sapphire Nuzlocke Rules 
 
-*Welcome to a Pokémon Alpha Sapphire Nuzlocke!*
+*Welcome to my Pokémon Alpha Sapphire Nuzlocke!*
 
 
 1. *Catching pokemon*
